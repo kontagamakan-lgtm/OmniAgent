@@ -26,17 +26,17 @@ darkdetect==0.8.0
 
 # --- Moteur LLM (DeepSeek, compatible OpenAI, API Messages d'Anthropic) -----
 openai==1.109.1
-httpx==0.28.1
+httpx==0.29.0
 tenacity==9.2.1
 tiktoken==0.14.0
 
 # --- Automatisation navigateur ----------------------------------------------
-playwright==1.65.2
+playwright==1.65.3
 
 # --- Recherche et extraction web --------------------------------------------
 beautifulsoup4==4.15.0
-lxml==6.1.3
-trafilatura==2.3.1
+lxml==6.2.1
+trafilatura==2.4.0
 ddgs==9.16.1
 
 # --- Documents et indexation ------------------------------------------------
